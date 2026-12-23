@@ -1,0 +1,43 @@
+# Python / Virtual Environment
+backend/.venv/
+.venv/
+__pycache__/
+backend/__pycache__/
+backend/model/__pycache__/
+backend/utils/__pycache__/
+*.pyc
+*.pyo
+
+# Runtime Uploads & Generated Results
+backend/uploads/*
+backend/results/*
+!backend/uploads/.gitkeep
+!backend/results/.gitkeep
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+
+# Trained Model Weights (large binaries — keep locally or host via Git LFS / Releases)
+backend/model_weights/*.pth
+backend/model_weights/*.pt
+backend/model_weights/*_smoke_metrics.json
+
+# Raw Dataset Folders (~16,012 images / ~248 MB — kept locally)
+Tomato_*/
+
+# Logs & Temporary Local Files
+.codex-logs/
+*.log
+*.err.log
+test_bg_echo.log
+code
+*.code-workspace
+
+# Environment / IDE / OS
+.env
+.env.*
+!.env.example
+.vscode/
+.DS_Store
+Thumbs.db

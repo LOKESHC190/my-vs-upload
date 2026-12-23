@@ -1,0 +1,62 @@
+{
+  "Bacterial Spot": {
+    "precaution": "Avoid handling wet plants, remove badly infected leaves, and sanitize tools between plants.",
+    "organic_remedy": "Use copper-based organic sprays and maintain strict field sanitation.",
+    "chemical_remedy": "Apply an approved copper bactericide or copper plus Mancozeb mixture as per label guidance.",
+    "fertilizer_advice": "Use balanced nutrition and avoid pushing excess soft growth with too much nitrogen."
+  },
+  "Early Blight": {
+    "precaution": "Avoid overhead watering and remove infected lower leaves quickly.",
+    "organic_remedy": "Spray neem oil or compost tea once per week and keep mulch below the canopy.",
+    "chemical_remedy": "Use Mancozeb, Chlorothalonil, or another approved fungicide as per label recommendations.",
+    "fertilizer_advice": "Apply a balanced NPK fertilizer and avoid excess nitrogen."
+  },
+  "Late Blight": {
+    "precaution": "Maintain wide plant spacing and strong air circulation around the crop.",
+    "organic_remedy": "Use garlic extract or copper-based organic sprays during humid periods.",
+    "chemical_remedy": "Apply copper fungicide or other recommended late blight fungicides.",
+    "fertilizer_advice": "Increase potassium support to strengthen leaves and fruiting."
+  },
+  "Leaf Mold": {
+    "precaution": "Reduce greenhouse humidity and improve pruning for better airflow.",
+    "organic_remedy": "Spray a mild baking soda solution with a natural sticking agent.",
+    "chemical_remedy": "Apply Chlorothalonil or another approved foliar fungicide.",
+    "fertilizer_advice": "Add calcium-rich nutrition to improve leaf strength and resilience."
+  },
+  "Septoria Leaf Spot": {
+    "precaution": "Remove infected lower leaves, improve airflow, and keep foliage dry during irrigation.",
+    "organic_remedy": "Use copper soap or bio-fungicide sprays and mulch the soil to reduce splash spread.",
+    "chemical_remedy": "Apply an approved fungicide such as Chlorothalonil or Mancozeb according to the label.",
+    "fertilizer_advice": "Maintain balanced feeding and support recovery with potassium and micronutrients."
+  },
+  "Spider Mites (Two-Spotted Spider Mite)": {
+    "precaution": "Monitor the undersides of leaves, reduce plant stress, and isolate heavily infested plants.",
+    "organic_remedy": "Use neem oil, insecticidal soap, or a strong water spray on leaf undersides.",
+    "chemical_remedy": "Use an approved miticide such as Abamectin or Spiromesifen as per label guidance.",
+    "fertilizer_advice": "Avoid excessive nitrogen that encourages soft new growth favored by mites."
+  },
+  "Target Spot": {
+    "precaution": "Improve airflow, avoid leaf wetness at night, and remove infected debris from the field.",
+    "organic_remedy": "Apply neem-based sprays with strict sanitation and canopy management.",
+    "chemical_remedy": "Use an approved broad-spectrum fungicide such as Chlorothalonil or Azoxystrobin per label.",
+    "fertilizer_advice": "Maintain balanced potassium and calcium to improve leaf strength."
+  },
+  "Tomato Mosaic Virus": {
+    "precaution": "Remove infected plants, disinfect hands and tools, and avoid tobacco contamination around plants.",
+    "organic_remedy": "There is no curative organic spray. Focus on roguing infected plants and sanitation.",
+    "chemical_remedy": "There is no direct chemical cure. Manage spread by sanitation and vector control where relevant.",
+    "fertilizer_advice": "Support healthy recovery in nearby plants with balanced compost and micronutrients."
+  },
+  "Tomato Yellow Leaf Curl Virus": {
+    "precaution": "Remove infected plants early and control whiteflies aggressively to slow virus spread.",
+    "organic_remedy": "Use neem oil, yellow sticky traps, and insect netting to reduce whitefly pressure.",
+    "chemical_remedy": "Use an approved insecticide program targeting whiteflies according to label recommendations.",
+    "fertilizer_advice": "Avoid excess nitrogen and support remaining plants with balanced potassium-rich feeding."
+  },
+  "Healthy": {
+    "precaution": "No disease detected. Continue sanitation and routine monitoring.",
+    "organic_remedy": "Not needed. Maintain preventive neem or compost tea if desired.",
+    "chemical_remedy": "Not needed.",
+    "fertilizer_advice": "Continue regular compost or balanced fertilizer application."
+  }
+}
